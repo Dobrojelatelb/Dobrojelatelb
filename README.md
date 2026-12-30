@@ -26,11 +26,5 @@ I am currently learning mobile app development from scratch, focusing on modern 
 
 ---
 
-### 📊 GitHub Stats
-
-![Dobrojelatelb's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dobrojelatelb&show_icons=true&theme=tokyonight)
-
----
-
 ### 📫 How to reach me
 * **Telegram:** [@Dobrojelatelbb](https://t.me/Dobrojelatelbb)
